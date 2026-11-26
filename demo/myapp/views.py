@@ -20,3 +20,6 @@ def chatbot(request):
 
 def universities(request):
     return render(request, "HTML/universities.html")
+
+def api_page(request):
+    return render(request, "HTML/apiname.html")
